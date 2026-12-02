@@ -101,11 +101,19 @@ const ResumeTab = ({ privateData }) => {
     
     publications: [
       {
-        title: "Publication Name Placeholder",
-        publisher: "Publisher Name Placeholder",
-        year: "2025",
-        country: "Canada"
-      }
+        title: "Semiconductor Wafer Exhaust Moisture Displacement Unit",
+        publisher: "Korea Academia-Industrial cooperation Society",
+        subject: "Application for System Automation",
+        year: "2015",
+        country: "South Korea"
+      },
+      {
+        title: "Robust Dissipative Filtering for Polytopic Uncertain Singular Systems in Continuous & Discrete Time",
+        publisher: "The Transactions of the Korean Institute of Electrical Engineers",
+        subject: "Automation & Control Theory",
+        year: "2014",
+        country: "South Korea"
+      },
     ]
     
   };
@@ -192,6 +200,11 @@ const ResumeTab = ({ privateData }) => {
                   <h5 className="edu-school">{pub.publisher}</h5>
                   {pub.country && <span className="edu-location">{pub.country}</span>}
                 </div>
+                {pub.subject && (
+                  <div className="education-row">
+                    <span className="edu-location">{pub.subject}</span>
+                  </div>
+                )}
               </div>
             ))}
           </section>
